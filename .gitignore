@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python Environment
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+
+# Project Specific Data (Temporary files)
+Uploaded_Resumes/
+resume_data.json
+
+# IDE Settings
+.vscode/
+.idea/
